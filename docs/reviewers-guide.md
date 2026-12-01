@@ -1,6 +1,6 @@
 # 评审导读
 
-建议先读三份：[README](../README.md) → [设计与测试报告 RC2（PDF）](../demo/delivery/设计与测试报告_RC2.pdf) → [提交清单](project/submission-checklist.md)。依次了解项目、实现与真实测试、尚缺的人员和平台条件；PDF为RC2材料，原测量版本逐项列明，旧RC1另行保留。
+先读 [RC4 设计与测试报告](../demo/delivery/设计与测试报告_RC4.pdf)，末两章给出 12 月 1 日复测和 AI 辅助开发记录。现场讲解使用 [RC4 答辩稿](../demo/presentation/答辩材料_RC4.pptx)。运行步骤见[工程包入口](../demo/delivery/README.md)，团队及平台状态见[提交清单](project/submission-checklist.md)。
 
 | 深入查看 | 用途与入口 |
 |---|---|

@@ -1,0 +1,24 @@
+{
+  "kind": "osdesign-materials-rc4",
+  "date": "2026-12-01",
+  "implementation_snapshot": "ea91209",
+  "material_base": "78548e2",
+  "measurement_sources": [
+    "9fc8050",
+    "ea91209",
+    "bb288cb",
+    "d8a331e",
+    "8d76aed"
+  ],
+  "analysis_source": "9fc8050",
+  "human_acceptance": "pending",
+  "video": "pending",
+  "competition_submission": "not_confirmed",
+  "files": {
+    "docs/implementation/design-and-test-report-rc4.md": "e2f83c6ae387aa364c3140c50d78744f42dc8ff223343bffefc60242c153cd05",
+    "demo/delivery/设计与测试报告_RC4.docx": "8fcbabfc1889c269498d14fd49f00654326eb47ebe9e3a8bde2a923894164326",
+    "demo/delivery/设计与测试报告_RC4.pdf": "93dbf0fe9d69cc7749a2e5476059694854f460aa029f654177ebfab97a5803f5",
+    "demo/presentation/答辩材料_RC4.pptx": "7c9d7506d81e8389e813b3950bae230963557019e2d14167a45f26c4484e7cc2",
+    "evidence/improvement/dec01-quota-summary.json": "79ac45bb6944cc93bc307e88e9f189d2506938c41c5fcfe4ea20386a09d5f79a"
+  }
+}

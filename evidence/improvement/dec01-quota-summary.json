@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01",
+  "measurement_commit": "9fc805006ea228e930e705319ff171709c770934",
+  "system": "openEuler 24.03 LTS-SP4",
+  "planned": 18,
+  "finalized": 18,
+  "analysis_groups": [
+    {
+      "quota_percent": null,
+      "n": 5,
+      "run_ids": [
+        "073ae0439aac45bf8cc41c2396243f32",
+        "1d534992a53e4586988620beef49fa01",
+        "47f2333b738b494b9915a2726d220ba0",
+        "5f62103b7aa441c892df85caca70619b",
+        "81e6b4e8ef3249df9a8fe61372f2fe56"
+      ],
+      "wall_median_seconds": 0.8157123579999848,
+      "wall_min_seconds": 0.8155934069999944,
+      "wall_max_seconds": 0.8157779690000098,
+      "cpu_median_seconds": 0.7749579999999999,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 1.0
+    },
+    {
+      "quota_percent": 50,
+      "n": 5,
+      "run_ids": [
+        "43bb256e268f4cb083b076214c9bd75a",
+        "76d0e7f76d5f4e99ae6fe779d23e2883",
+        "8fc7b0aceb014ac69613ee8c314d6e1a",
+        "a23db94b576a4410a280aa68ac113fa0",
+        "c58b36ad834848b09397e2903d07023f"
+      ],
+      "wall_median_seconds": 1.567542651999986,
+      "wall_min_seconds": 1.5672714000000383,
+      "wall_max_seconds": 1.5676757440000415,
+      "cpu_median_seconds": 0.783902,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 1.9216855508274833
+    },
+    {
+      "quota_percent": 100,
+      "n": 5,
+      "run_ids": [
+        "1c58e2b6710f463fab08b11c84d049e0",
+        "5b5e93444a61425e8a5e97932d0dea3d",
+        "8b0d5ef2f6424677a9182df6719d68e9",
+        "a80a8b384a224ac1a3014c9cbfd2d72e",
+        "fe214a11fc6342aa9a96d1d0381b6431"
+      ],
+      "wall_median_seconds": 0.8156390400000078,
+      "wall_min_seconds": 0.8155710609999574,
+      "wall_max_seconds": 0.8157648119999976,
+      "cpu_median_seconds": 0.7703249999999999,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 0.9999101178261455
+    }
+  ],
+  "warmup_run_ids": [
+    "909c8f30de9e4b919833e3bc9832e3aa",
+    "a02373a78eb7489f9dade54834a7a8cd",
+    "a34794c9cf434e1d83b41fd846d87b68"
+  ],
+  "integration_tests": 40,
+  "skipped": 0
+}

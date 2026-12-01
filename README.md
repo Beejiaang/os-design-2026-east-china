@@ -1,7 +1,7 @@
 # 2026 操作系统设计赛 · 华东区域赛
 
-> 2026-11-18 工程复验版 RC3 包含逐次节流证据、零样本档位和跨 SSH 登录比较。运行源码 ea91209 已在 openEuler 上通过 40 项测试，含两轮环境一致及一轮亲和性变化实验。[复验记录](docs/validation/login-session.md)
-> 获取工程 ZIP 后先读包根 README.txt，从 Git bundle 检出源码。正式书面报告与幻灯片仍为 RC2；新增演示见[评审导读](docs/reviewers-guide.md)。人员交叉验收、演示视频与平台提交见[提交清单](docs/project/submission-checklist.md)。
+> **当前候选版本 RC4（2026-12-01）**　[RC4 设计报告](demo/delivery/设计与测试报告_RC4.pdf) · [可编辑报告](demo/delivery/设计与测试报告_RC4.docx) · [答辩 PPT](demo/presentation/答辩材料_RC4.pptx) · [工程包与复验入口](demo/delivery/README.md)。
+> 12 月 1 日的 openEuler 复测通过 40 项测试，三档实验共 18 次。报告和 PPT 已纳入 AI 辅助开发记录。人员交叉验收、正式视频及官方报名与提交状态见[提交清单](docs/project/submission-checklist.md)。
 
 2026 年操作系统设计赛华东区域赛参赛项目仓库，涵盖选题分析、技术方案、源代码、测试实验、开发文档与演示材料。
 
@@ -41,7 +41,7 @@ OSDESIGN_INTEGRATION=1 python3 -m unittest discover -s tests -v
 
 当前输出协议为 run 1.1，含中断与恢复状态；可用 [真实样例](examples/measured-run-1.1.json) 接通解析。2026-11-16 的 A 干净源码在 openEuler 通过 17 项测试及 12 次正常实验；另保留 5 份故障注入最终记录，均单独列出并排除性能样本。恢复命令和机器格式见 [数据协议](docs/contracts/data-contract.md)。新增 B/C 验证不能直接继承这份目标系统结论。
 
-## 当前候选材料 RC2
+## 历史候选材料 RC2
 
 [P0/P1/P2更新后的设计与测试报告](docs/implementation/design-and-test-report-rc2.md)、[9页PDF](demo/delivery/设计与测试报告_RC2.pdf)、[可编辑Word](demo/delivery/设计与测试报告_RC2.docx)、[12页PPT](demo/presentation/答辩材料_RC2.pptx)已生成。数值按各批原测量提交追溯，运行源码仍与bb288cb一致；[本轮核验与限制](docs/validation/release-validation-rc2.md)说明文档渲染、图表数据、材料哈希与未完成人工事项。RC2未新建标签或正式发布。
 
@@ -57,7 +57,7 @@ OSDESIGN_INTEGRATION=1 python3 -m unittest discover -s tests -v
 
 目录入口：[文档分区导航](docs/README.md)、[工程文件存放规则](docs/project/directory-layout.md)。代码、负载、实验、协议、证据和演示材料分别放在对应目录；占位说明不代表 B/C 功能已完成。
 
-使用 Agent 开发的队友先读 **[AGENTS.md](AGENTS.md)**，再看 **[统一口径](docs/project/project-contract.md)**、**[数据协议](docs/contracts/data-contract.md)** 和 **[角色交接/可复制启动任务](docs/handoff/agent-handoff.md)**。A 原集成分支是 `feat/member-a-runner`，首轮全链路为 `feat/bc-end-to-end`，对照/诊断为 `feat/b-comparison-validation`，旧材料/交接保留在 `feat/c-defense-reproduction`，当前候选集成分支为 `feat/a-release-preparation`；推送/PR/合并状态见交接，不默认远端已包含它。
+使用 Agent 开发的队友先读 **[AGENTS.md](AGENTS.md)**，再看 **[统一口径](docs/project/project-contract.md)**、**[数据协议](docs/contracts/data-contract.md)** 和 **[角色交接/可复制启动任务](docs/handoff/agent-handoff.md)**。A 原集成分支是 `feat/member-a-runner`，首轮全链路为 `feat/bc-end-to-end`，对照/诊断为 `feat/b-comparison-validation`，旧材料/交接保留在 `feat/c-defense-reproduction`，旧候选集成分支为 `feat/a-release-preparation`，RC4 共享分支为 `feat/a-offline-review-package`；推送/PR/合并状态见交接，不默认远端已包含它。
 
 1. 阅读 **[三人分工与阶段验收说明](docs/project/work-allocation.md)**：A 系统与集成、B 负载与实验、C 分析与报告，含课程关联、接口和验收条件。
 2. 使用 **[提交清单](docs/project/submission-checklist.md)** 检查工程、文档、测试、视频、来源许可和官方平台提交；勾选须附证据。
@@ -93,7 +93,7 @@ OSDESIGN_INTEGRATION=1 python3 -m unittest discover -s tests -v
 
 本仓库原创文档采用 [CC BY-SA 4.0](LICENSE)，程序代码采用 [MIT](LICENSE-CODE)。第三方资料及引用内容保留原许可。
 
-最近更新：**2026-11-17（Asia/Shanghai）**。赛事动态以官方平台最新公告为准。
+最近更新：**2026-12-01（Asia/Shanghai）**。赛事动态以官方平台最新公告为准。
 
 术语统一入口：[资源、计时与完成状态](docs/contracts/glossary.md)。
 

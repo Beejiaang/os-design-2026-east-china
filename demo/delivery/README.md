@@ -1,4 +1,12 @@
-# RC3 工程复验版
+# RC4 候选交付
+
+[下载完整工程 ZIP](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip) · [SHA256](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip.sha256)
+
+[设计报告 PDF](设计与测试报告_RC4.pdf) · [可编辑 Word](设计与测试报告_RC4.docx) · [可编辑答辩 PPT](../presentation/答辩材料_RC4.pptx) · [材料哈希清单](release-manifest-rc4.json)。
+
+解压至新目录，按包根 README.txt 在 openEuler x86_64、CPython 3.11 和 systemd 用户会话中离线运行。MANIFEST.json 给出源码提交和每份文件的 SHA256。12 月 1 日测量源码为 9fc8050；本次更新的是材料与打包工具。队友复验、视频及平台接收状态见[提交清单](../../docs/project/submission-checklist.md)。
+
+## 历史工程包 RC3
 
 [下载 RC3 离线工程包](工程复验_RC3.zip) · [SHA256 校验文件](工程复验_RC3.zip.sha256)
 
@@ -9,7 +17,7 @@
 本地交付目录为项目工作区的 工程复验_20261118，ZIP 为 69,659,692 字节，内容清单 166 项。源码提交 9fc805006ea228e930e705319ff171709c770934，ZIP SHA256 为 ab7f0318041fcfe18deff5bf1663e8ac23b7618a97aa8babd6503fb0dde18135。在 openEuler 新目录解开实际 ZIP，从包根 README.txt 原样提取命令执行。新 Git 检出和新 venv 仅用包内 wheels 安装项目，pip check 和 doctor 通过，40 项测试零跳过，默认实验 18 次完成，其中 15 次正式样本进入分析、3 次预热单列，结束时工作树干净。[实际命令、日志、清单与原始数据](../../evidence/improvement/offline-rc3-verification.tar.gz)
 
 
-# 当前候选材料 RC2
+## 历史材料 RC2
 
 新材料：[9页报告Word](设计与测试报告_RC2.docx)、[PDF](设计与测试报告_RC2.pdf)、[12页可编辑PPT](../presentation/答辩材料_RC2.pptx)、[RC2独立清单](release-manifest-rc2.json)。本版纳入P0/P1/P2，原测量源码与材料版本分别记录，详见[材料核验](../../docs/validation/release-validation-rc2.md)。
 
@@ -25,7 +33,7 @@ SHA256：`eab420289e88867375f2c371ed9892d0903c4024566df4bbf51c18fb771cbab5`，�
 
 只支持源码/可编辑安装与report extra离线依赖；dev extra的Ruff未放进此wheels集合，离线开发检查需另行准备。不能将该包当成正式视频、人员验收或赛事接收。旧RC1的包及材料继续保留在下文。
 
-## 当前候选交付 RC1
+## 历史候选交付 RC1
 
 [设计与测试报告Word](设计与测试报告_RC1.docx)、[PDF](设计与测试报告_RC1.pdf)为七页正式技术稿，覆盖实现、功能/性能测试、同类工具和限制；[哈希与来源](release-manifest.json)、[冻结复验](../../docs/validation/release-validation.md)可追溯。PPT已完成代理原生PowerPoint逐页版式检查，人员验收与视频按用户要求排除。
 

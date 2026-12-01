@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import io
 import json
+import re
 import subprocess
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -21,8 +22,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--wheels", type=Path)
-    parser.add_argument("--label", choices=("RC1", "RC2", "RC3"), default="RC1")
+    parser.add_argument("--label", choices=("RC1", "RC2", "RC3", "RC4"))
     args = parser.parse_args()
+    filename_labels = set(re.findall(r"RC[0-9]+", args.output.stem))
+    if args.label is None:
+        args.label = next(iter(filename_labels), "RC1")
+    if (filename_labels and filename_labels != {args.label}) or args.label not in {"RC1", "RC2", "RC3", "RC4"}:
+        parser.error("output filename and release label must identify the same supported version")
     if git("status", "--porcelain").strip():
         parser.error("commit the reviewed changes before packaging")
     branch = git("symbolic-ref", "--quiet", "HEAD").decode().strip()
