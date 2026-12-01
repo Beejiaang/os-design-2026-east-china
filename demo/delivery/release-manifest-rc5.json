@@ -1,0 +1,28 @@
+{
+  "kind": "osdesign-materials-rc5",
+  "date": "2026-12-01",
+  "implementation_snapshot": "ea91209",
+  "material_base": "af02c37",
+  "measurement_sources": [
+    "af02c37",
+    "9fc8050",
+    "ea91209",
+    "bb288cb",
+    "d8a331e",
+    "8d76aed"
+  ],
+  "analysis_source": "9fc8050",
+  "human_acceptance": "passed_team_reported",
+  "video": "pending",
+  "competition_submission": "not_confirmed",
+  "files": {
+    "docs/implementation/design-and-test-report-rc5.md": "4c0e545e4cf5410666c49bc3dbac10e7cc25f8b2d0ff8874ba34826dfd3d4e30",
+    "demo/delivery/设计与测试报告_RC5.docx": "5c84faeabb9f942965dcdad86839c3a6d43afd68e7c5c9b97d3d9652948e7322",
+    "demo/delivery/设计与测试报告_RC5.pdf": "8582f171cca286a8a61f9e4e848da17768e64ec6bcc3b534cd67796e37ac9ec9",
+    "demo/presentation/答辩材料_RC5.pptx": "48256e92dd92200c0143c02af181b4c28fd7346742b9793f3ad9656b41291c9c",
+    "evidence/improvement/dec01-quota-summary.json": "79ac45bb6944cc93bc307e88e9f189d2506938c41c5fcfe4ea20386a09d5f79a",
+    "evidence/improvement/holdout-rc5.json": "6453b211b265859704c1f2c69d1fc3a55b8420f41a06c262dfa3dc180a078c8d",
+    "docs/implementation/teaching-answer-key.md": "1a4e6e1c2efa6744a6cfaba581af6c9df349a321272ef7f1a0f7cdea572b547b",
+    "docs/validation/team-acceptance.md": "82582496dee45f3a3b362533259f4c4202c07ba16aa74dd7f84117c948502524"
+  }
+}

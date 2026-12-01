@@ -1,6 +1,8 @@
 # 最新接续：RC3 工程离线复验包
 
-当前共享分支为 `feat/a-offline-review-package`，评审从 [RC4](../../demo/delivery/README.md) 进入。打包源码分支为 `feat/a-rc4-materials`，沿用 RC3 发布 ZIP 纳入仓库前的工程历史，完整集成历史保存在共享分支。成员验收和视频待办。
+队友已完成实测并通过验收（据团队成员确认）。正式视频仍待制作。
+
+当前共享分支为 `feat/a-offline-review-package`，评审从 [RC5](../../demo/delivery/README.md) 进入。打包源码分支为 `feat/a-rc5-materials`，沿用 RC3 发布 ZIP 纳入仓库前的工程历史，完整集成历史保存在共享分支。队友已完成实测并通过验收（据团队成员确认）。
 
 A 集成，基于 8e02f88，打包源码 9fc8050。包根命令已在目标机新检出、新环境完整运行。范围与原始记录见[RC3 解包实测](../../demo/delivery/README.md)。下一步由非实现者使用同一包进行盲测并填写实际结果，团队同步正式材料和视频。
 

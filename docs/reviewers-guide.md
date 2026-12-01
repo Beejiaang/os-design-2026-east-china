@@ -1,6 +1,8 @@
 # 评审导读
 
-先读 [RC4 设计与测试报告](../demo/delivery/设计与测试报告_RC4.pdf)，末两章给出 12 月 1 日复测和 AI 辅助开发记录。现场讲解使用 [RC4 答辩稿](../demo/presentation/答辩材料_RC4.pptx)。运行步骤见[工程包入口](../demo/delivery/README.md)，团队及平台状态见[提交清单](project/submission-checklist.md)。
+队友已完成实测并通过验收（据团队成员确认）。正式视频仍待制作。
+
+先读 [RC5 设计与测试报告](../demo/delivery/设计与测试报告_RC5.pdf)，末两章给出 12 月 1 日复测和 AI 辅助开发记录。现场讲解使用 [RC5 答辩稿](../demo/presentation/答辩材料_RC5.pptx)。运行步骤见[工程包入口](../demo/delivery/README.md)，团队及平台状态见[提交清单](project/submission-checklist.md)。
 
 | 深入查看 | 用途与入口 |
 |---|---|
@@ -15,3 +17,5 @@
 RC2 后续实测可从[评分项与现场演示](validation/quota-evidence.md)进入，包含可直接打开的节流证据报告。
 
 [跨登录会话复测](validation/login-session.md)展示同一虚拟机重连 SSH 后的正向对照，以及 CPU 亲和性变化时的拒绝。
+
+[独立批次方案](validation/threshold-holdout-plan.md) · [完整逐组结果](../evidence/improvement/holdout-rc5.json) · [教师参考答案](implementation/teaching-answer-key.md)

@@ -1,4 +1,14 @@
-# RC4 候选交付
+# RC5 候选交付
+
+[下载完整工程 ZIP](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC5.zip) · [SHA256](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC5.zip.sha256)
+
+[设计报告 PDF](设计与测试报告_RC5.pdf) · [可编辑 Word](设计与测试报告_RC5.docx) · [可编辑答辩 PPT](../presentation/答辩材料_RC5.pptx) · [材料哈希清单](release-manifest-rc5.json)。
+
+解压至新目录，按包根 README.txt 在 openEuler x86_64、CPython 3.11 和 systemd 用户会话中离线运行。MANIFEST.json 给出源码提交和每份文件的 SHA256。12 月 1 日测量源码为 9fc8050；本次更新的是材料与打包工具。队友已完成实测并通过验收（据团队成员确认）。视频及平台接收状态见[提交清单](../../docs/project/submission-checklist.md)。
+
+## 历史版本 RC4
+
+RC4 发布时记录
 
 [下载完整工程 ZIP](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip) · [SHA256](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip.sha256)
 
