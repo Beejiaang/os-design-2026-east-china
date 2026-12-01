@@ -7,3 +7,4 @@
 *.pdf binary
 evidence/improvement/quota-report.html text eol=lf
 evidence/improvement/derived-missing-50.html text eol=lf
+evidence/improvement/dec01-quota-summary.json text eol=lf

@@ -1,10 +1,12 @@
 # 材料、版本与 SHA256 对应表
 
-生成时 Git HEAD：`c5498b9ea9dc58722a7316e8137b515ecd5f4214`；分支：`improve/22-current-materials`。
+生成时 Git HEAD：`bb737c0cff0da7b77d80b28fa164129fd518cf14`；分支：`feat/a-rc4-materials`。
 
-生成时除本表外的改动路径：[]。
+生成时除本表外的改动路径：[".gitattributes"]。
 
 release-manifest-rc2.json：实现快照 `bb288cb`；测量来源 `bb288cb, d8a331e, 8d76aed`；分析来源 `bb288cb`。
+
+release-manifest-rc4.json：实现快照 `ea91209`；测量来源 `9fc8050, ea91209, bb288cb, d8a331e, 8d76aed`；分析来源 `9fc8050`。
 
 release-manifest.json：实现快照 `2697479`；测量来源 `2ac22b7, 8d76aed`；分析来源 `25b7f32`。
 
@@ -16,17 +18,25 @@ release-manifest.json：实现快照 `2697479`；测量来源 `2ac22b7, 8d76aed`
 | [demo/delivery/设计与测试报告_RC1.pdf](../../demo/delivery/%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A_RC1.pdf) | `086aff71451ffaa4bd15a967a61984e445c5a720` | committed | `542c606cdbcc86d2487268fe823c1a621fe1843058339491480599061bd3a8c9` |
 | [demo/delivery/设计与测试报告_RC2.docx](../../demo/delivery/%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A_RC2.docx) | `4dbb7797e014ea3df62d03d3a59b706e0c0c82a4` | committed | `62a674fd082f4afee244d037b446bb0b5c60ebaa87445d6f8ec7e58f3dd01fc7` |
 | [demo/delivery/设计与测试报告_RC2.pdf](../../demo/delivery/%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A_RC2.pdf) | `4dbb7797e014ea3df62d03d3a59b706e0c0c82a4` | committed | `bfd38899fc6beb5e89551ec5c2d8f3166bc125a1f2c6b950abe31ebd7f036962` |
+| [demo/delivery/设计与测试报告_RC4.docx](../../demo/delivery/%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A_RC4.docx) | `bb737c0cff0da7b77d80b28fa164129fd518cf14` | committed | `8fcbabfc1889c269498d14fd49f00654326eb47ebe9e3a8bde2a923894164326` |
+| [demo/delivery/设计与测试报告_RC4.pdf](../../demo/delivery/%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%B5%8B%E8%AF%95%E6%8A%A5%E5%91%8A_RC4.pdf) | `bb737c0cff0da7b77d80b28fa164129fd518cf14` | committed | `93dbf0fe9d69cc7749a2e5476059694854f460aa029f654177ebfab97a5803f5` |
 | [demo/presentation/答辩初稿_20261117_v1.pptx](../../demo/presentation/%E7%AD%94%E8%BE%A9%E5%88%9D%E7%A8%BF_20261117_v1.pptx) | `269747946cdc9ac8679d96e792f4e09e79fbc638` | committed | `9951ee0c63aaefc542e3508d2c7231aa57f24b6a17eae1a38b3b10345213f515` |
 | [demo/presentation/答辩材料_RC2.pptx](../../demo/presentation/%E7%AD%94%E8%BE%A9%E6%9D%90%E6%96%99_RC2.pptx) | `4dbb7797e014ea3df62d03d3a59b706e0c0c82a4` | committed | `9f00d0892379e6c1a36856322ee06b50bb97683072f2eb7c7f0cd7a23d543a0e` |
+| [demo/presentation/答辩材料_RC4.pptx](../../demo/presentation/%E7%AD%94%E8%BE%A9%E6%9D%90%E6%96%99_RC4.pptx) | `bb737c0cff0da7b77d80b28fa164129fd518cf14` | committed | `7c9d7506d81e8389e813b3950bae230963557019e2d14167a45f26c4484e7cc2` |
 | [docs/implementation/design-and-test-report-rc2.md](../implementation/design-and-test-report-rc2.md) | `4dbb7797e014ea3df62d03d3a59b706e0c0c82a4` | committed | `727b483b2fa17a9f68c29258e3c6344cebd9b1cd7d8d3953b2524e4929c2d778` |
+| [docs/implementation/design-and-test-report-rc4.md](../implementation/design-and-test-report-rc4.md) | `bb737c0cff0da7b77d80b28fa164129fd518cf14` | committed | `e2f83c6ae387aa364c3140c50d78744f42dc8ff223343bffefc60242c153cd05` |
 | [docs/implementation/design-and-test-report.md](../implementation/design-and-test-report.md) | `086aff71451ffaa4bd15a967a61984e445c5a720` | committed | `a4f80f69a0bd2d0ad67bb11587fb8d61de282c0cfb10e6970b930d7ff3819c55` |
-| [docs/implementation/teaching-experiments.md](../implementation/teaching-experiments.md) | `4ccef588fe312adfb3e411dff5f041cfa12221ac` | committed | `5030a10e8f1cd3ada3babeba5ad8cfd1cda22ffbe0f6f1bbd5416276c0052186` |
+| [docs/implementation/teaching-experiments.md](../implementation/teaching-experiments.md) | `dbe1999a71401ca823800f80eb81e769c766a65b` | committed | `a3f9b9ca150a6b5cd44b2fee030b440e7223cb59467659ca44fd9f3b9ddb0b3c` |
 | [evidence/comparison/comparison-openeuler-20261117.tar.gz](../../evidence/comparison/comparison-openeuler-20261117.tar.gz) | `57c865e3f7298b1ac84dd9efe2756abf7dbd443b` | committed | `4cd8a2efc8211a3c8232826f2c9754e5a608e2735442ad3a5f8dbb1b6de25cf5` |
 | [evidence/comparison/improve01-openeuler-20261117.tar.gz](../../evidence/comparison/improve01-openeuler-20261117.tar.gz) | `4f8ca84cc54a75d38f45019354e54d871d7082f5` | committed | `c16fdd557ee061c3be25f19bb72afd64a1d844b986250e4d7142e7862681ce52` |
+| [evidence/improvement/dec01-quota-summary.json](../../evidence/improvement/dec01-quota-summary.json) | `bb737c0cff0da7b77d80b28fa164129fd518cf14` | committed | `79ac45bb6944cc93bc307e88e9f189d2506938c41c5fcfe4ea20386a09d5f79a` |
 | [evidence/improvement/improve-p0-openeuler-20261117.tar.gz](../../evidence/improvement/improve-p0-openeuler-20261117.tar.gz) | `29b660f69748a6beac66ded3ed7ad91a5cabffa4` | committed | `6d6eed19561c7e31cf7374c33a5200701cee1056ceb7587bf65a1d8579327a8f` |
+| [evidence/improvement/offline-rc3-verification.tar.gz](../../evidence/improvement/offline-rc3-verification.tar.gz) | `78548e2d3086ac5ca31770c2cfd9d2074618ee05` | committed | `c2a4b2d4e77e4f3ea7b7a9ad59401ebbc09942239b4489a2237a5647d6d6c128` |
 | [evidence/improvement/p1-final-openeuler-20261117.tar.gz](../../evidence/improvement/p1-final-openeuler-20261117.tar.gz) | `7cc4042bca92bc0d7bebf5e2f7ba47526694dac5` | committed | `607c013dcd73c88ea1a1ad389df2d4761a7023d11c6db04c512a7fa9d0a0a1c1` |
 | [evidence/improvement/p1-staged-openeuler-20261117.tar.gz](../../evidence/improvement/p1-staged-openeuler-20261117.tar.gz) | `7cc4042bca92bc0d7bebf5e2f7ba47526694dac5` | committed | `00a1e3f1f53fb77477da95dfa13a617c220fefd59fabaa498d9458d087046cd6` |
+| [evidence/improvement/quota-evidence-1118.tar.gz](../../evidence/improvement/quota-evidence-1118.tar.gz) | `dbe1999a71401ca823800f80eb81e769c766a65b` | committed | `5e08165a8366081e3a087e9c0be6c75dbcc31e458162583aa1a26e68a7336baf` |
 | [evidence/improvement/rc2-material-qa-20261117.tar.gz](../../evidence/improvement/rc2-material-qa-20261117.tar.gz) | `4dbb7797e014ea3df62d03d3a59b706e0c0c82a4` | committed | `1d1d387c86704e415e7884f8da15920df10710b5396be002dfba531c5ac352e3` |
+| [evidence/improvement/session-compare-1118.tar.gz](../../evidence/improvement/session-compare-1118.tar.gz) | `8e02f886f09afc63d85c934e466fe87fb970b379` | committed | `8f53fdf89bcf3589ac140e1e9801d5c7eccec7ca286a152acda3bedc0a569ad1` |
 | [evidence/integration/bc-openeuler-20261117.tar.gz](../../evidence/integration/bc-openeuler-20261117.tar.gz) | `537027ea98c7446f111455a8257beb166524c6c0` | committed | `f92c16f2f72681ca8c560339394d82091885246a270a694e91dd681713e2e6a8` |
 | [evidence/integration/bc-wsl-20261117.tar.gz](../../evidence/integration/bc-wsl-20261117.tar.gz) | `537027ea98c7446f111455a8257beb166524c6c0` | committed | `1c07b283fe1930c3c05b1225035fb7c41bddacc9bff3530f650186ac55dcafec` |
 | [evidence/member-a/openeuler-20261116.tar.gz](../../evidence/member-a/openeuler-20261116.tar.gz) | `de34b8ca107934758ac1655a214b5c0db15eba05` | committed | `5e619dcf3f272250bc133b4b70aacda66a66b4dd2d4c113e7079cb7d17a60405` |
