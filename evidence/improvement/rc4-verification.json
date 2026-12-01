@@ -1,0 +1,69 @@
+{
+  "verified": "2026-12-01",
+  "method": "agent offline installation from final RC4 ZIP and execution of its README instructions",
+  "source_commit": "af02c37d2b0c35bfaa23f1f510a6e0a99cbee3f5",
+  "zip_sha256": "c43de55a40149fbcf791ffb618d2e5e8673acaa7c1663b301226c79e645b7720",
+  "tests": 40,
+  "skipped": 0,
+  "clean_worktree": true,
+  "planned": 18,
+  "completed": 18,
+  "eligible": 15,
+  "warmups": 3,
+  "groups": [
+    {
+      "quota_percent": null,
+      "n": 5,
+      "run_ids": [
+        "011367c090f14c7fa0cfaf33a64b4be4",
+        "4c391d5b342f4311a8d4ef2874cc6aed",
+        "7854b3e925134284867e3e32930192bf",
+        "aa6cef610ab744f48bf136385e466879",
+        "ea7c97b7b57347abb20f6b3e6c66475d"
+      ],
+      "wall_median_seconds": 0.8154063059999999,
+      "wall_min_seconds": 0.765082467999946,
+      "wall_max_seconds": 0.8154998299999079,
+      "cpu_median_seconds": 0.7700919999999999,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 1.0
+    },
+    {
+      "quota_percent": 50,
+      "n": 5,
+      "run_ids": [
+        "20bb19ba2bf848188a5c2d29038f81cd",
+        "6a08c55929ed4099b5587cd7fbd610cd",
+        "8138dfc618154527a12f09069dcdd807",
+        "ac6d2e765adb480eb9762d98eb3b3f90",
+        "b2a234de60384dfdaf419503458fe1a7"
+      ],
+      "wall_median_seconds": 1.5182430549999708,
+      "wall_min_seconds": 1.5163290469999993,
+      "wall_max_seconds": 1.5665405160000319,
+      "cpu_median_seconds": 0.777755,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 1.8619466685850858
+    },
+    {
+      "quota_percent": 100,
+      "n": 5,
+      "run_ids": [
+        "51c755863b2f4700b34f5e7f079bcaab",
+        "77c9b8cd7f7e4fba93d69c98259e02f3",
+        "b07a07553cd94105b50db43fb38c46f0",
+        "b370dccf1cfe4c8ea7bbe7a7e31b2d68",
+        "dcede00772cc467b86346c01d744b18c"
+      ],
+      "wall_median_seconds": 0.8153495139999904,
+      "wall_min_seconds": 0.8152338569999529,
+      "wall_max_seconds": 0.8154015569999729,
+      "cpu_median_seconds": 0.766431,
+      "comparable": true,
+      "reasons": [],
+      "wall_ratio_to_unlimited": 0.9999303512867248
+    }
+  ]
+}

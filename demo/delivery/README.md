@@ -1,10 +1,12 @@
 # RC4 候选交付
 
-[下载完整工程 ZIP](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip) · [SHA256](https://github.com/Beejiaang/os-design-2026-east-china/raw/refs/heads/feat/a-offline-review-package/demo/delivery/工程复验_RC4.zip.sha256)
+[下载完整工程 ZIP](工程复验_RC4.zip) · [SHA256](工程复验_RC4.zip.sha256)
 
 [设计报告 PDF](设计与测试报告_RC4.pdf) · [可编辑 Word](设计与测试报告_RC4.docx) · [可编辑答辩 PPT](../presentation/答辩材料_RC4.pptx) · [材料哈希清单](release-manifest-rc4.json)。
 
 解压至新目录，按包根 README.txt 在 openEuler x86_64、CPython 3.11 和 systemd 用户会话中离线运行。MANIFEST.json 给出源码提交和每份文件的 SHA256。12 月 1 日测量源码为 9fc8050；本次更新的是材料与打包工具。队友复验、视频及平台接收状态见[提交清单](../../docs/project/submission-checklist.md)。
+
+12 月 1 日已对最终 ZIP 的 173 项内容及 RC4 材料哈希逐项核验。openEuler 新目录从包内 Git 历史检出 `af02c37`，用包内 wheels 创建独立环境，依赖检查、环境预检与 40 项测试通过，零跳过。默认实验完成 18 次，15 个正式样本通过分析，3 次预热单列，结束时源码检出干净。[本轮复验记录](../../evidence/improvement/rc4-verification.json)。
 
 ## 历史工程包 RC3
 
