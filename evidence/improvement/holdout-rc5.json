@@ -1,0 +1,354 @@
+{
+  "source": "af02c37",
+  "minimum": 5,
+  "threshold": 0.15,
+  "completed": 108,
+  "eligible": 90,
+  "warmups": 18,
+  "blocks": {
+    "A": {
+      "first_measured_at": "2026-12-01T10:57:00.784756+00:00",
+      "comparisons": [
+        {
+          "scenario": "healthy-1",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "3cc2bb7a6a8f429383dc22ed1d49fdd8",
+            "5bfbdaccb5b14091aeb347c39432f9af",
+            "b4cde02464304b8183d9dd39be16aa8f",
+            "b6748b8e674241d1ba4a25cd2a33c305",
+            "c7d66de10e2d4b0bbe248fbbab992a07"
+          ],
+          "wall_ratio": 0.9999515707840843,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.999729544354684,
+            1.000320502786327
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "mild-5",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "19491fb1fc6249ae823a0c087f089d4b",
+            "58e710b159524d65a3674d4684550974",
+            "9b1cfed09e7d49c0b22bda4c3b23b7d0",
+            "ed1c0fad43654e488280090adb56a478",
+            "fd9179a6b00c4490940b3a0e304cd1c5"
+          ],
+          "wall_ratio": 0.999872381314011,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.9996552769076884,
+            1.000139182514835
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "boundary-15",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "4de2238e61b648cc944a2ced6e929b06",
+            "74225711be1b47eba0aa7bb33c3e5a46",
+            "9c26d6f99ad24221b190b2a2b572f0f5",
+            "a301250d932e427cadd9bee9640d78f1",
+            "cd399386c6844d19b5cb72903d16c022"
+          ],
+          "wall_ratio": 1.0753167798591592,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            1.075033919469557,
+            1.1514407914057903
+          ],
+          "threshold_sensitive": true
+        },
+        {
+          "scenario": "clear-25",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "746be58fdd43471e8e44d42b83d4d62b",
+            "89041353649e4e2096bca7fee08646c1",
+            "da4dd73a93e0437dbecadc50c038ceb0",
+            "eefba86c916a4f7182d21fdfffb79761",
+            "fa49cdceb0dc4e418868d215c85e4502"
+          ],
+          "wall_ratio": 1.2258094642857154,
+          "verdict": "slowdown_needs_review",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            1.2254393482319155,
+            1.3016447487905085
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "healthy-2",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "33323b68c01f4f0a8c9f55f44e4680ca",
+            "53f77b185d3640bc9cf1e3bd73dcd622",
+            "68da00c660f64cb6ad99b17519ab9503",
+            "934510cc95e748e9993d24bdf963e1a9",
+            "dffbb28788d84e46808d461f98877a0d"
+          ],
+          "wall_ratio": 0.9995517370741176,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.9992211152105362,
+            0.9999542201152234
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "affinity",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "18c72e65092349d49c34cf0ae3eb4dbc",
+            "45c0245ea1a94e94bd67c1220a5dfbf4",
+            "49b7a8e3fe9d462c8caa6c1736b92b6e",
+            "b11ac3d95a3c4669bd7ff761b47f3eca",
+            "c6b73d2d25b844589143923aebe2d793"
+          ],
+          "current_run_ids": [
+            "15795702767c4502b2e226b3e3f7b65e",
+            "289db0dcd40f4f4db1db141d4af7fe56",
+            "cf0623273708471d98e8e0ebcc01c45c",
+            "ef45cdbedff149fc8354e222aceccecb",
+            "f970ce72953642dca013854e91e8336d"
+          ],
+          "wall_ratio": null,
+          "verdict": "unable_to_compare",
+          "reasons": [
+            "environment metadata differs"
+          ],
+          "observed_range_ratio_bounds": null,
+          "threshold_sensitive": null
+        }
+      ]
+    },
+    "B": {
+      "first_measured_at": "2026-12-01T10:57:49.687577+00:00",
+      "comparisons": [
+        {
+          "scenario": "healthy-1",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "4cedda22e0034e2ba9aba98f9fd802f7",
+            "5ceae5113e9f412094403e6d6588b937",
+            "5ea86b8143dc47628a28990233bfb6e7",
+            "61db94b9556c42a4ba074862f5ec58d0",
+            "64f3dc063e0b4d24a53af94a0977b2cc"
+          ],
+          "wall_ratio": 1.0003838782453018,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.9244244975828512,
+            1.0008332694357556
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "mild-5",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "087a4afc19d04a6f8c0f29b0273daa15",
+            "1a7b621af1ae4476b32d15efd6477bfd",
+            "4242ed48cf27477b9a86a36d5b8eed8c",
+            "da9d8b61ba384d51a7a5f889a0be3ba9",
+            "f4f63f561e8e4f318f43338acce484f4"
+          ],
+          "wall_ratio": 1.000391558486372,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.9998336750707775,
+            1.000713870901804
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "boundary-15",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "23987dc3ec084e8d82ad08aa1396b43d",
+            "5a423e3931d44ed19f3cabbb99df33d5",
+            "69e16b12cb46424ab41c29a1b6b7affc",
+            "76eccefee5a54e83b02f09216c9ce594",
+            "aa22ccf9096148ae8393e0c6cfddea41"
+          ],
+          "wall_ratio": 1.075883142831384,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            1.0752411242184483,
+            1.1510727710151458
+          ],
+          "threshold_sensitive": true
+        },
+        {
+          "scenario": "clear-25",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "150c7f49524f4107ba912020bf534bea",
+            "2990569d57854edca3987c92bb108906",
+            "7d388f699c034a318c706b1607b62d22",
+            "b98588048b074af581f418848089275f",
+            "c62fb127dffa46eda574305e8794cfd7"
+          ],
+          "wall_ratio": 1.226497951632912,
+          "verdict": "slowdown_needs_review",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            1.2257160505059115,
+            1.2267842625932208
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "healthy-2",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "09752b1d3b8e4555bc772125c249c4f2",
+            "30334d7543e5404ab5894522abea6e39",
+            "308767eabe6c4bf4b7b6e67c403ffa68",
+            "49e2be77d6cf44ae8d5fef9dfebd6fb9",
+            "d92447f45e0b4922a0d95abf764ac8b3"
+          ],
+          "wall_ratio": 1.0004230808551557,
+          "verdict": "no_threshold_signal",
+          "reasons": [],
+          "observed_range_ratio_bounds": [
+            0.9997331983961067,
+            1.000783010773437
+          ],
+          "threshold_sensitive": false
+        },
+        {
+          "scenario": "affinity",
+          "quota_percent": 100,
+          "baseline_n": 5,
+          "current_n": 5,
+          "baseline_run_ids": [
+            "3bc9a6c3ac2d45b49834acca16390dd0",
+            "705eaf005ab144b7b3dc6e0360243c92",
+            "77d6a10bca83455195297403c70fa22d",
+            "934809e621a84908a62ee76f403fab89",
+            "e0a2127803844b9cbb14e84c6dbdc684"
+          ],
+          "current_run_ids": [
+            "4ee55895f81c47b5855037b2701402eb",
+            "67bff4e9c9be4446b58c7dd9adf2d737",
+            "972b598442144ebbbc1e602cdab3e0c7",
+            "e424def1c0d74b6aaa58454a9cf5b8f8",
+            "e430c991092f4615be57a393a06c0c42"
+          ],
+          "wall_ratio": null,
+          "verdict": "unable_to_compare",
+          "reasons": [
+            "environment metadata differs"
+          ],
+          "observed_range_ratio_bounds": null,
+          "threshold_sensitive": null
+        }
+      ]
+    }
+  }
+}

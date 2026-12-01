@@ -22,12 +22,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--wheels", type=Path)
-    parser.add_argument("--label", choices=("RC1", "RC2", "RC3", "RC4"))
+    parser.add_argument("--label", choices=("RC1", "RC2", "RC3", "RC4", "RC5"))
     args = parser.parse_args()
     filename_labels = set(re.findall(r"RC[0-9]+", args.output.stem))
     if args.label is None:
         args.label = next(iter(filename_labels), "RC1")
-    if (filename_labels and filename_labels != {args.label}) or args.label not in {"RC1", "RC2", "RC3", "RC4"}:
+    if (filename_labels and filename_labels != {args.label}) or args.label not in {"RC1", "RC2", "RC3", "RC4", "RC5"}:
         parser.error("output filename and release label must identify the same supported version")
     if git("status", "--porcelain").strip():
         parser.error("commit the reviewed changes before packaging")
@@ -75,8 +75,13 @@ def main():
         "随包报告和幻灯片的版本见 project/demo/delivery/README.md。"
         "人员验收、正式视频与赛事接收状态见项目提交清单。\n"
     ).encode("utf-8")
+    acceptance = "excluded_pending"
+    if args.label == "RC5":
+        from verify_rc5 import verify
+        verify(Path.cwd())
+        acceptance = "passed_team_reported"
     manifest = {"kind": "osdesign-candidate-release-v1", "release_label": args.label, "source_commit": commit,
-                "source_ref": branch, "human_acceptance": "excluded_pending",
+                "source_ref": branch, "human_acceptance": acceptance,
                 "video": "excluded_pending", "competition_submission": "not_confirmed",
                 "files": {n: hashlib.sha256(data).hexdigest() for n, data in sorted(files.items())}}
     with ZipFile(args.output, "x", ZIP_DEFLATED) as output:

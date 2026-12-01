@@ -62,3 +62,5 @@ PYTHONPATH=src python3 -m report results/lesson-slow/experiment --baseline resul
 ### 现场核对内核节流
 
 在[实测报告与缺证据练习](../validation/quota-evidence.md)中选一条 50% 样本，读出 run_id、CPU 时间、耗时与节流次数。然后找一条 100% 样本比较。解释为什么“字段缺失”“字段为零”和“本轮实际出现节流”需要三种不同的表述。
+
+[教师参考答案与 10 分判分示例](teaching-answer-key.md)

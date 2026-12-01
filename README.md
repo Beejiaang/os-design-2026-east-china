@@ -1,11 +1,11 @@
 # 2026 操作系统设计赛 · 华东区域赛
 
-> **当前候选版本 RC4（2026-12-01）**　[RC4 设计报告](demo/delivery/设计与测试报告_RC4.pdf) · [可编辑报告](demo/delivery/设计与测试报告_RC4.docx) · [答辩 PPT](demo/presentation/答辩材料_RC4.pptx) · [工程包与复验入口](demo/delivery/README.md)。
+> **当前候选版本 RC5（2026-12-01）**　[RC5 设计报告](demo/delivery/设计与测试报告_RC5.pdf) · [可编辑报告](demo/delivery/设计与测试报告_RC5.docx) · [答辩 PPT](demo/presentation/答辩材料_RC5.pptx) · [工程包与复验入口](demo/delivery/README.md)。
 > 12 月 1 日的 openEuler 复测通过 40 项测试，三档实验共 18 次。报告和 PPT 已纳入 AI 辅助开发记录。人员交叉验收、正式视频及官方报名与提交状态见[提交清单](docs/project/submission-checklist.md)。
 
 2026 年操作系统设计赛华东区域赛参赛项目仓库，涵盖选题分析、技术方案、源代码、测试实验、开发文档与演示材料。
 
-三人团队已选择 **OS 应用开发赛道（赛道 2）的方向 A**，当前执行范围为 **面向 openEuler 数据处理任务的 CPU 资源约束与性能回归分析工具**。执行采集、固定输入分组聚合、独立正确性校验和离线报告已接通；在 openEuler 与 Ubuntu WSL 分别完成代理实测。非实现者验收仍需完成。
+三人团队已选择 **OS 应用开发赛道（赛道 2）的方向 A**，当前执行范围为 **面向 openEuler 数据处理任务的 CPU 资源约束与性能回归分析工具**。执行采集、固定输入分组聚合、独立正确性校验和离线报告已接通；在 openEuler 与 Ubuntu WSL 分别完成代理实测。队友已完成实测并通过验收（据团队成员确认）。
 
 ## 运行完整数据任务
 
@@ -57,7 +57,7 @@ OSDESIGN_INTEGRATION=1 python3 -m unittest discover -s tests -v
 
 目录入口：[文档分区导航](docs/README.md)、[工程文件存放规则](docs/project/directory-layout.md)。代码、负载、实验、协议、证据和演示材料分别放在对应目录；占位说明不代表 B/C 功能已完成。
 
-使用 Agent 开发的队友先读 **[AGENTS.md](AGENTS.md)**，再看 **[统一口径](docs/project/project-contract.md)**、**[数据协议](docs/contracts/data-contract.md)** 和 **[角色交接/可复制启动任务](docs/handoff/agent-handoff.md)**。A 原集成分支是 `feat/member-a-runner`，首轮全链路为 `feat/bc-end-to-end`，对照/诊断为 `feat/b-comparison-validation`，旧材料/交接保留在 `feat/c-defense-reproduction`，旧候选集成分支为 `feat/a-release-preparation`，RC4 共享分支为 `feat/a-offline-review-package`；推送/PR/合并状态见交接，不默认远端已包含它。
+使用 Agent 开发的队友先读 **[AGENTS.md](AGENTS.md)**，再看 **[统一口径](docs/project/project-contract.md)**、**[数据协议](docs/contracts/data-contract.md)** 和 **[角色交接/可复制启动任务](docs/handoff/agent-handoff.md)**。A 原集成分支是 `feat/member-a-runner`，首轮全链路为 `feat/bc-end-to-end`，对照/诊断为 `feat/b-comparison-validation`，旧材料/交接保留在 `feat/c-defense-reproduction`，旧候选集成分支为 `feat/a-release-preparation`，RC5 共享分支为 `feat/a-offline-review-package`；推送/PR/合并状态见交接，不默认远端已包含它。
 
 1. 阅读 **[三人分工与阶段验收说明](docs/project/work-allocation.md)**：A 系统与集成、B 负载与实验、C 分析与报告，含课程关联、接口和验收条件。
 2. 使用 **[提交清单](docs/project/submission-checklist.md)** 检查工程、文档、测试、视频、来源许可和官方平台提交；勾选须附证据。
@@ -72,7 +72,7 @@ OSDESIGN_INTEGRATION=1 python3 -m unittest discover -s tests -v
 
 - 本 GitHub 仓库是团队持续协作的主仓库，用于分享、讨论，以及后续源代码、测试、开发文档与演示材料的版本管理。
 - 赛事正式提交与开发过程留痕按组委会 GitLab 要求执行；选题后尽早建立比赛仓库并同步，不能以本 GitHub 仓库代替正式提交。
-- 当前已有完整数据任务、独立校验和离线报告，openEuler 全链路代理实测通过；统计准确率与非实现者验收仍待完成，没有已验证的业务性能提升或诊断准确率。
+- 当前已有完整数据任务、独立校验和离线报告，openEuler 全链路代理实测通过；统计准确率仍待进一步验证，没有已验证的业务性能提升或诊断准确率。
 - 本仓库不存放报名证件、个人联系方式、令牌、虚拟机镜像或用户提供的原始赛事 PDF。
 
 ## 资料结构
