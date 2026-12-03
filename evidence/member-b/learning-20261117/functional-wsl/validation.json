@@ -1,0 +1,77 @@
+{
+  "kind": "member-b-functional-validation-v1",
+  "timestamp_utc": "2026-11-17T15:53:20.903200+00:00",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "purpose": "functional checks only; no performance claims",
+  "workload_sha256": "1260350b13bc0c0242a39e6f23503581ee3ef5185f9672c3cb239be2b09e46d8",
+  "validator_sha256": "62a5a50971ec6d05131b908e831095df8875072dcc35e385dcbaf22d9d0f53d7",
+  "reference_sha256": "4c28db152de9315aa6076647d8ce6dfd16bbd983dfd1ec036009db863a07c19d",
+  "input_unchanged": true,
+  "checks": [
+    {
+      "case": "normal",
+      "expected": "success",
+      "exit_code": 0,
+      "error": null,
+      "exact_output": true,
+      "check_passed": true,
+      "stdout_sha256": "3272e911089c33a7be70846b794fe5c75cd994109717e3fad2e4d05da6cb6517"
+    },
+    {
+      "case": "two-passes",
+      "expected": "success",
+      "exit_code": 0,
+      "error": null,
+      "exact_output": true,
+      "check_passed": true,
+      "stdout_sha256": "3272e911089c33a7be70846b794fe5c75cd994109717e3fad2e4d05da6cb6517"
+    },
+    {
+      "case": "extra-15",
+      "expected": "success",
+      "exit_code": 0,
+      "error": null,
+      "exact_output": true,
+      "check_passed": true,
+      "stdout_sha256": "3272e911089c33a7be70846b794fe5c75cd994109717e3fad2e4d05da6cb6517"
+    },
+    {
+      "case": "extra-100",
+      "expected": "success",
+      "exit_code": 0,
+      "error": null,
+      "exact_output": true,
+      "check_passed": true,
+      "stdout_sha256": "3272e911089c33a7be70846b794fe5c75cd994109717e3fad2e4d05da6cb6517"
+    },
+    {
+      "case": "bad-value",
+      "expected": "input_rejected",
+      "exit_code": 1,
+      "error": null,
+      "exact_output": false,
+      "check_passed": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "negative-group",
+      "expected": "input_rejected",
+      "exit_code": 1,
+      "error": null,
+      "exact_output": false,
+      "check_passed": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "bad-columns",
+      "expected": "input_rejected",
+      "exit_code": 1,
+      "error": null,
+      "exact_output": false,
+      "check_passed": true,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "passed": true
+}

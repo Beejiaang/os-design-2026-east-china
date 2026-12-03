@@ -1,0 +1,23 @@
+{
+  "upstream_commit": "54ef9281905b5316010b5484d62795fb8fb092ab",
+  "state": "uncommitted source snapshot",
+  "results": {
+    "windows": {
+      "passed": 32,
+      "skipped": 9
+    },
+    "wsl_integration": {
+      "passed": 41,
+      "skipped": 0
+    },
+    "functional_windows": 7,
+    "functional_wsl": 7
+  },
+  "sha256": {
+    "workloads/dataset.py": "4c28db152de9315aa6076647d8ce6dfd16bbd983dfd1ec036009db863a07c19d",
+    "workloads/group_aggregate.py": "1260350b13bc0c0242a39e6f23503581ee3ef5185f9672c3cb239be2b09e46d8",
+    "experiments/compare_tools.py": "90930e757c616854990ebf35e78b8b3c638106242bb303334e32836b84d2522e",
+    "experiments/verify_workload.py": "62a5a50971ec6d05131b908e831095df8875072dcc35e385dcbaf22d9d0f53d7",
+    "tests/test_member_b.py": "dab87903086184aaa6ebbcccd2c04829303ca35abbb90db182f66a6cc801ca7b"
+  }
+}

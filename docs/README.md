@@ -1,5 +1,9 @@
 # 文档导航
 
+当前协作入口：[12 月 3 日后续安排](project/next-steps-20261203.md)，说明你需要准备的 openEuler 环境、代理推进项和团队提交缺项。
+
+成员 B 学习入口：[从输入到正确性证据](implementation/member-b-guide.md)，含手算示例、代码阅读顺序、Windows/Linux 命令和清理机制解释；本轮验证见 [B 功能验收与讲解](validation/member-b-learning.md)。
+
 所有命令默认从仓库根目录运行。Agent 从 [AGENTS.md](../AGENTS.md) 开始；本文按用途划分文档，避免把历史方案当当前接口。
 
 | 分区 | 入口 | 用途 |
@@ -16,3 +20,4 @@
 | 历史资料 | [旧计划](history/project-plan.md)、[选题分析](history/topic-analysis.md)、[讨论模板](history/team-review.md) | 保留决策过程，不覆盖当前计划和协议 |
 
 文件存放边界见 [工程分区规则](project/directory-layout.md)。新增文档放到相应分区，并补充本页或对应交接入口，不在 docs 根目录继续平铺。
+

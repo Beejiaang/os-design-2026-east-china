@@ -1,0 +1,328 @@
+test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) ... 
+  test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{') ... ERROR
+  test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='[]') ... ERROR
+  test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{}') ... ERROR
+  test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{"cgroup_path":null}') ... ERROR
+test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) ... 
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=0) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=5) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=15) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=25) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=100) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=0) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=5) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=15) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=25) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=100) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=0) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=5) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=15) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=25) ... FAIL
+  test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=100) ... FAIL
+test_exact_checker_rejects_corrupted_serializations (test_member_b.MemberBTests.test_exact_checker_rejects_corrupted_serializations) ... ok
+test_failed_cleanup_overrides_execution_and_is_saved (test_member_b.MemberBTests.test_failed_cleanup_overrides_execution_and_is_saved) ... ok
+test_generated_matrix_and_no_overwrite (test_member_b.MemberBTests.test_generated_matrix_and_no_overwrite) ... ok
+test_hand_computed_boundaries_empty_and_reordered (test_member_b.MemberBTests.test_hand_computed_boundaries_empty_and_reordered) ... ok
+test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) ... 
+  test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='0,10001', method='aggregate') ... FAIL
+  test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='0,-10001', method='aggregate') ... FAIL
+  test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='9223372036854775808,0', method='aggregate') ... FAIL
+  test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='9223372036854775808,0', method='reference') ... ERROR
+test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) ... 
+  test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max 0', quota=None) ... FAIL
+  test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max -1', quota=None) ... FAIL
+  test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max garbage', quota=None) ... FAIL
+  test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='-50000 -100000', quota=50) ... FAIL
+test_time_rejects_overflowing_cpu_sum (test_member_b.MemberBTests.test_time_rejects_overflowing_cpu_sum) ... FAIL
+
+======================================================================
+ERROR: test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 88, in test_bad_snapshot_still_cleans_and_finalizes
+    result = native_run({'timeout_seconds': 1, 'command': ['fixture']}, 50, directory, Path('time'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 79, in native_run
+    group = Path(json.loads((directory / "snapshot.json").read_text())["cgroup_path"])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\json\decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+======================================================================
+ERROR: test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='[]')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 67, in native_run
+    group = Path(snapshot["cgroup_path"])
+                 ~~~~~~~~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 88, in test_bad_snapshot_still_cleans_and_finalizes
+    result = native_run({'timeout_seconds': 1, 'command': ['fixture']}, 50, directory, Path('time'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 79, in native_run
+    group = Path(json.loads((directory / "snapshot.json").read_text())["cgroup_path"])
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+
+======================================================================
+ERROR: test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{}')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 67, in native_run
+    group = Path(snapshot["cgroup_path"])
+                 ~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'cgroup_path'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 88, in test_bad_snapshot_still_cleans_and_finalizes
+    result = native_run({'timeout_seconds': 1, 'command': ['fixture']}, 50, directory, Path('time'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 79, in native_run
+    group = Path(json.loads((directory / "snapshot.json").read_text())["cgroup_path"])
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'cgroup_path'
+
+======================================================================
+ERROR: test_bad_snapshot_still_cleans_and_finalizes (test_member_b.MemberBTests.test_bad_snapshot_still_cleans_and_finalizes) (snapshot='{"cgroup_path":null}')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 67, in native_run
+    group = Path(snapshot["cgroup_path"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1162, in __init__
+    super().__init__(*args)
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 373, in __init__
+    raise TypeError(
+TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 88, in test_bad_snapshot_still_cleans_and_finalizes
+    result = native_run({'timeout_seconds': 1, 'command': ['fixture']}, 50, directory, Path('time'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\操作系统设计赛\os-design-2026-east-china\experiments\compare_tools.py", line 79, in native_run
+    group = Path(json.loads((directory / "snapshot.json").read_text())["cgroup_path"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1162, in __init__
+    super().__init__(*args)
+  File "C:\Users\Bejiang\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 373, in __init__
+    raise TypeError(
+TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'
+
+======================================================================
+ERROR: test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='9223372036854775808,0', method='reference')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 46, in test_input_domain_matches_independent_reference
+    method(data)
+  File "E:\操作系统设计赛\os-design-2026-east-china\workloads\dataset.py", line 49, in reference
+    db.executemany("INSERT INTO data VALUES (?, ?)", records())
+OverflowError: Python int too large to convert to SQLite INTEGER
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=15)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=25)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=1, extra=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=15)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=25)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=2, extra=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=15)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=25)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_cli_exact_bytes_all_work_controls (test_member_b.MemberBTests.test_cli_exact_bytes_all_work_controls) (passes=4, extra=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 36, in test_cli_exact_bytes_all_work_controls
+    self.assertTrue(check_output(output, expected), repr(result.stdout))
+AssertionError: False is not true : b'{"rows":3,"groups":[[0,1,-10000],[2,2,0]]}\r\n'
+
+======================================================================
+FAIL: test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='0,10001', method='aggregate')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 45, in test_input_domain_matches_independent_reference
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='0,-10001', method='aggregate')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 45, in test_input_domain_matches_independent_reference
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_input_domain_matches_independent_reference (test_member_b.MemberBTests.test_input_domain_matches_independent_reference) (body='9223372036854775808,0', method='aggregate')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 45, in test_input_domain_matches_independent_reference
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max 0', quota=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 107, in test_quota_rejects_malformed_period_and_negative_budget
+    self.assertFalse(quota_matches({'cpu_max': value}, quota))
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max -1', quota=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 107, in test_quota_rejects_malformed_period_and_negative_budget
+    self.assertFalse(quota_matches({'cpu_max': value}, quota))
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='max garbage', quota=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 107, in test_quota_rejects_malformed_period_and_negative_budget
+    self.assertFalse(quota_matches({'cpu_max': value}, quota))
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_quota_rejects_malformed_period_and_negative_budget (test_member_b.MemberBTests.test_quota_rejects_malformed_period_and_negative_budget) (value='-50000 -100000', quota=50)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 107, in test_quota_rejects_malformed_period_and_negative_budget
+    self.assertFalse(quota_matches({'cpu_max': value}, quota))
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_time_rejects_overflowing_cpu_sum (test_member_b.MemberBTests.test_time_rejects_overflowing_cpu_sum)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\操作系统设计赛\os-design-2026-east-china\tests\test_member_b.py", line 112, in test_time_rejects_overflowing_cpu_sum
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.929s
+
+FAILED (failures=23, errors=5)

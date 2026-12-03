@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "54ef9281905b5316010b5484d62795fb8fb092ab",
+  "state": "uncommitted text snapshot; not performance baseline",
+  "windows_python": "3.12.10",
+  "wsl_python": "3.14.4",
+  "results": {
+    "windows": {
+      "passed": 30,
+      "skipped": 9
+    },
+    "wsl_integration": {
+      "passed": 39,
+      "skipped": 0
+    }
+  },
+  "sha256": {
+    "workloads/dataset.py": "96d9b389db7d5aeea375f67c75a81cb2fe863f0c9e8abcf7b96261e1c9c72173",
+    "workloads/group_aggregate.py": "c3c1d257acb640b3cc8691034a1f6035b800741e7e41647c5975018fdb952567",
+    "experiments/compare_tools.py": "e7b8ce8582f527c5c8940537ebd2cbadf875d337e060b27b1fe3e4e61a05e371",
+    "tests/test_member_b.py": "54205777f70dd26b3394c7ae5b8bd8d8665504e8c574a9072a519f99faa7791c"
+  }
+}
