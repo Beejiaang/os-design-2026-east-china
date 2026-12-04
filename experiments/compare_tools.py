@@ -19,13 +19,22 @@ from workloads.dataset import generate, reference, check_output, sha256
 
 
 def quota_matches(snapshot, quota):
-    parts = (snapshot.get("cpu_max") or "").split()
-    if quota is None:
+    """核对配额证据：cpu.max 的预算/周期之比 × 100 对应单个 CPU 百分比。"""
+    value = snapshot.get("cpu_max")
+    if value is None and quota is None:
+        # 叶节点没有 cpu.max 时还需父节点证据，不能把缺文件当成无限制。
         subtree = snapshot.get("parent_subtree_control")
-        return (len(parts) == 2 and parts[0] == "max") or (not parts and isinstance(subtree, str) and "cpu" not in subtree.split())
+        return isinstance(subtree, str) and "cpu" not in subtree.split()
+    if not isinstance(value, str):
+        return False
+    parts = value.split()
     try:
-        return len(parts) == 2 and parts[0] != "max" and abs(int(parts[0]) / int(parts[1]) * 100 - quota) < 0.1
-    except (ValueError, ZeroDivisionError):
+        if len(parts) != 2 or int(parts[1]) <= 0:
+            return False
+        if quota is None:
+            return parts[0] == "max"
+        return int(parts[0]) > 0 and abs(int(parts[0]) / int(parts[1]) * 100 - quota) < 0.1
+    except (ValueError, OverflowError):
         return False
 
 
@@ -39,7 +48,11 @@ def parse_time(path):
     wall, user, system = map(float, parts[:3])
     if any(not math.isfinite(v) or v < 0 for v in (wall, user, system)):
         raise ValueError("Invalid time metrics")
-    return {"wall_seconds": wall, "cpu_seconds": user + system, "exit_code": int(parts[3])}
+    cpu = user + system
+    # 两个有限浮点数相加仍可能溢出；异常测量不能进入统计。
+    if not math.isfinite(cpu):
+        raise ValueError("Invalid total CPU time")
+    return {"wall_seconds": wall, "cpu_seconds": cpu, "exit_code": int(parts[3])}
 
 
 def native_run(config, quota, directory, time_binary):
@@ -64,6 +77,8 @@ def native_run(config, quota, directory, time_binary):
         (directory / "launch.log").write_text(launched.stdout + launched.stderr)
         row["launcher_exit_code"] = launched.returncode
         snapshot = json.loads((directory / "snapshot.json").read_text())
+        if not isinstance(snapshot, dict) or not isinstance(snapshot.get("cgroup_path"), str) or not snapshot["cgroup_path"]:
+            raise ValueError("Invalid comparison cgroup snapshot")
         group = Path(snapshot["cgroup_path"])
         row.update(snapshot)
         row.update(parse_time(directory / "time.txt"))
@@ -74,9 +89,11 @@ def native_run(config, quota, directory, time_binary):
     except (OSError, ValueError, subprocess.TimeoutExpired) as exc:
         row["error"] = str(exc)
     finally:
+        # 无论计时/快照解析是否失败，都必须尝试清理并保留最终状态。
+        # cleanup_failed 优先于执行成功：任务结束不意味着子进程已清干净。
         # Native collect normally already unloaded it. Verify only this owned UUID.
-        if group is None and (directory / "snapshot.json").exists():
-            group = Path(json.loads((directory / "snapshot.json").read_text())["cgroup_path"])
+        # A corrupt/missing snapshot must not bypass cleanup. With no path,
+        # cleanup queries systemd using this invocation's owned UUID unit.
         row["cleanup_ok"], row["cleanup_detail"] = cleanup(unit, group)
         if not row["cleanup_ok"]:
             row["status"] = "cleanup_failed"
@@ -168,3 +185,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+

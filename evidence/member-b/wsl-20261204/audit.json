@@ -1,0 +1,31 @@
+{
+  "source_pr": "325dc0c935310b2078350921dd47439d7eca3829",
+  "verified_source_blobs": 36,
+  "local_snapshot": "71f28dc27ee5b3fcb5fba8fc768a4a853396644f",
+  "environment": "Ubuntu 26.04.1 LTS WSL2",
+  "source_clean_after_run": true,
+  "measured_runs": 18,
+  "nonwarmups": 15,
+  "independently_verified_outputs": 18,
+  "report_sha256": "06e4235946b127a94f64a358d4d8f1aec5aeb7e13989122f075190b8513350b7",
+  "input_sha256": "fd19912b5e8be5e6b2f5607eddc1401f907990fa1f47dc3568492f6cffa586e2",
+  "groups": [
+    {
+      "quota_percent": null,
+      "n": 5,
+      "wall_median_s": 0.36126820799836423
+    },
+    {
+      "quota_percent": 100,
+      "n": 5,
+      "wall_median_s": 0.314905858002021
+    },
+    {
+      "quota_percent": 50,
+      "n": 5,
+      "wall_median_s": 0.3875037749967305
+    }
+  ],
+  "archive_sha256": "c4ebc84f17c1243d898e63f40df74feaaeb8118a75cb67e204b7f9a65291836f",
+  "archive_bytes": 242599
+}

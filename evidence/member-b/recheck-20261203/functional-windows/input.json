@@ -1,0 +1,7 @@
+{
+  "generator": "lcg32-csv-v1",
+  "rows": 10000,
+  "groups_requested": 29,
+  "seed": 42,
+  "sha256": "9a68c5f7d4cad914c6f21860d4bfd8951411fcd78337c9cc7e0800dc64ff7ac4"
+}

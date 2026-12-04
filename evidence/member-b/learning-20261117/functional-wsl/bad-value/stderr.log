@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/e/操作系统设计赛/os-design-2026-east-china/workloads/group_aggregate.py", line 41, in <module>
+    result = aggregate(args.input)
+  File "/mnt/e/操作系统设计赛/os-design-2026-east-china/workloads/group_aggregate.py", line 23, in aggregate
+    raise ValueError("Input outside supported integer bounds")
+ValueError: Input outside supported integer bounds
